@@ -5,7 +5,7 @@ echo: false
 section-divs: false
 ---
 
-**Stuff I teach or taught**
+## courses I teach or taught
 
 ### [<i class="bi bi-cloud-rain-fill"></i> Surface Hydrology](/surface-hydrology){target="_blank"}
 
@@ -15,19 +15,21 @@ section-divs: false
 
 ### [{{< iconify whh solarsystem >}} Physics 1](/physics1){target="_blank"} (2018--2022)
 
-### [{{< iconify mdi ruler >}} Measure](/measure){target="_blank"}
+### [{{< iconify mdi ruler >}} Measure](/measure){target="_blank"} (in construction)
 
 </br>
 
-**Stuff I'm learning myself **
+## stuff I'm teaching myself
 
 ### [{{< iconify foundation graph-bar >}} Statistics and ML](/statistics){target="_blank"}
 
 ### [{{< iconify fa6-solid shapes >}} Mishmash of topics](/mishmash){target="_blank"}
 
+### [<img src="/archive/images/double-cover-favicon-32.svg" width="35" style='vertical-align:top;' align="left">   Double Cover](/double-cover){target="_blank"}
+
 </br>
 
-**Admin stuff, related to teaching**
+## admin stuff, related to teaching
 
 ### [{{< fa seedling >}} Environmental Quality MSc Program](/courses/environment){target="_blank"}
 

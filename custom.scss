@@ -4,14 +4,6 @@
 /*-- scss:defaults --*/
 /*-- scss:rules --*/
 
-// rotating fontawesome icons
-// https://stackoverflow.com/questions/34378940/rotating-a-font-awesome-icon-on-hover/34379054
-.svv:hover {
-  animation: fa-spin 2s linear;
-}
-@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);transform:rotate(359deg)}}
-@keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);transform:rotate(359deg)}}
-
 // Buttons
 .btn {
   font-size: 90%;
